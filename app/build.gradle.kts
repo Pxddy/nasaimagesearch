@@ -69,6 +69,10 @@ android {
         }
     }
 
+    configurations.configureEach {
+        resolutionStrategy.force(libs.kotlin.metadata.jvm)
+    }
+
     buildFeatures {
         compose = true
         buildConfig = true
@@ -106,7 +110,6 @@ dependencies {
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
 
-    implementation(libs.kotlin.metadata.jvm)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.collections.immutable)
     implementation(libs.kotlinx.serialization.json)
