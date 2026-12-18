@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-activityCompose = "1.13.0"
+activityCompose = "1.13.1"
 androidDesugarJdkLibs = "2.1.5"
 androidxHiltNavigationCompose = "1.4.0"
 androidxLifecycle = "2.11.1"
